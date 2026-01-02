@@ -21,8 +21,11 @@ const ttChocolates = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Noon - By M&A | Bespoke Stationery",
-  description: "Luxury cards, invites, and design customizations.",
+  title: "Noon - By M&A",
+  description: "Bespoke Stationery",
+  icons: {
+    icon: '/images/icon.png', // This path automatically maps to public/images/icon.png
+  },
 };
 
 const tenor = Tenor_Sans({ 
